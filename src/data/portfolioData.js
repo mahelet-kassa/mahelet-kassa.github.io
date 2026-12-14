@@ -2,7 +2,7 @@ export const portfolioItems = [
   {
     id: 'modal-06',
     title: 'E-Commerce Platform',
-    image: 'images/pro-shop.png',
+    image: 'images/pro-shop.jpg',
     alt: 'E-Commerce Platform',
     description: 'This is an eCommerce platform developed using the MERN stack and Redux, featuring a comprehensive shopping cart that supports both PayPal and credit/debit card payments.',
     category: 'Full Stack Web Application',
@@ -12,7 +12,7 @@ export const portfolioItems = [
   {
     id: 'modal-07',
     title: 'Restaurant Reservation Platform',
-    image: 'images/portfolio/restaurant-reservation.png',
+    image: 'images/portfolio/restaurant-reservation.jpg',
     alt: 'Restaurant Reservation Platform',
     description: 'This is a Restaurant Reservation Website Frontend built using React and backend in Express.JS',
     category: 'Full Stack Web Application',
@@ -40,7 +40,7 @@ export const portfolioItems = [
   {
     id: 'modal-02',
     title: 'Recipe Finder',
-    image: 'images/portfolio/recipie-finder.png',
+    image: 'images/portfolio/recipie-finder.jpg',
     alt: 'Recipe Finder - React Native Application',
     description: `I developed an advanced recipe application utilizing React, designed for culinary enthusiasts. It features a robust search mechanism, allowing users to filter recipes by ingredients, dietary restrictions, and cuisine. The application employs React Native's component-based architecture for a modular UI, integrated with external APIs for comprehensive recipe data.`,
     category: 'Full Stack Mobile Application',

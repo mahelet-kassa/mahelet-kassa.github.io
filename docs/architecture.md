@@ -29,7 +29,7 @@ The site must:
 | Quality | Target for this site |
 | --- | --- |
 | Availability | The static host and its CDN. A second broken copy is not a fallback. |
-| Performance | One HTML document, one JS bundle, one CSS bundle, long-lived hashed assets. |
+| Performance | One HTML document, one JS bundle, one CSS bundle, long-lived hashed assets. Each photo is requested once, and the file is sized for the space it fills. |
 | Security | HTTPS, a content security policy that allows only this origin, no secrets in the bundle. |
 | Cost | Cents at this traffic. No NAT gateway, load balancer, or database. |
 | Change safety | CI must fail when the built HTML is not the compiled app. |

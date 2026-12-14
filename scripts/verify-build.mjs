@@ -48,6 +48,22 @@ for (const host of forbiddenHosts) {
   }
 }
 
+const maxImageBytes = 400 * 1024
+function walk(dir) {
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const full = join(dir, entry.name)
+    if (entry.isDirectory()) {
+      walk(full)
+    } else if (/\.(jpe?g|png|webp)$/i.test(entry.name)) {
+      const size = readFileSync(full).length
+      if (size > maxImageBytes) {
+        failures.push(`${full} is ${size} bytes; photos must be ${maxImageBytes} bytes or smaller`)
+      }
+    }
+  }
+}
+walk(dist)
+
 if (failures.length > 0) {
   for (const failure of failures) {
     console.error(failure)

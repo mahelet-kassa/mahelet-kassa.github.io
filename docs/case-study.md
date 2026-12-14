@@ -25,6 +25,8 @@ The repository and the live site disagreed.
 
 **Gate CI on the artifact, not only on a successful compiler exit.** `scripts/verify-build.mjs` fails the job if the built HTML still loads source JSX or is missing the canonical URL. A production-dependency audit fails the job on high findings in the packages visitors receive. Vite's remaining advisory needs Vite 8, which is a separate upgrade.
 
+**Ship one copy of each photo.** The old stylesheet and the React stylesheet both pointed at the hero and skills images, and the skills image was a 6000-pixel file drawn at 5% opacity. The legacy rules no longer request those files. The copies in `public/images/` are resized for the layout. Screenshots the page does not render are not in that folder.
+
 **Delete the unused template.** `js/main.js` posted to `inc/sendEmail.php` after that file was already gone. The React page never imported `js/`, `extras.html`, or the Grunt config. Those files, and the notes that told a reader to add jQuery from a CDN, are removed so the repository matches the site that actually ships.
 
 **Bundle icons.** Font Awesome and Devicon are dependencies of the build. The content security policy can then allow only this origin. The page no longer waits on three public CDNs to draw its icons. The Devicon file is about 1.2 MB because that package ships a full icon font and no smaller woff2 cut. That size is the cost of drawing the skill marks without jsDelivr.
