@@ -93,11 +93,9 @@ mahelet-kassa.github.io/
 │   │   ├── About.jsx
 │   │   ├── Skills.jsx
 │   │   ├── Portfolio.jsx
-│   │   ├── PortfolioModal.jsx
 │   │   ├── Resume.jsx
 │   │   ├── Contact.jsx
 │   │   ├── Footer.jsx
-│   │   ├── Preloader.jsx
 │   │   └── BackToTop.jsx
 │   ├── hooks/             # Custom React hooks
 │   │   └── useActiveSection.js
@@ -108,9 +106,7 @@ mahelet-kassa.github.io/
 │   ├── App.jsx            # Main App component
 │   ├── main.jsx           # Entry point
 │   └── index.css          # Global styles
-├── css/                   # Original CSS files (preserved)
-│   ├── base.css
-│   ├── main.css
+├── css/
 │   └── fonts.css
 ├── vite.config.js         # Vite configuration
 ├── package.json

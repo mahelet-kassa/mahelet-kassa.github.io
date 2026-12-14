@@ -30,7 +30,6 @@
 - Resume timeline
 - Contact section
 - Footer
-- Preloader
 - Back to Top button
 
 ✅ **jQuery Functionality Replaced:**
@@ -42,7 +41,7 @@
 - Scroll to top → React state
 
 ✅ **Assets Preserved:**
-- The styles the React page still uses (`base.css`, `main.css`, `fonts.css`)
+- The two text faces the page uses (`fonts.css`)
 - All images copied to public/images/
 - Resume PDF copied to public/
 - Favicon copied to public/
@@ -67,7 +66,7 @@ public/
 ## Important Notes
 
 1. **Images**: All images are now in `public/images/` and should be referenced with `/images/...` path
-2. **CSS**: Original CSS files are preserved and imported in `main.jsx`
+2. **CSS**: `main.jsx` imports `css/fonts.css` for Lora and Poppins. The page layout lives in `src/index.css`.
 3. **No jQuery**: All jQuery dependencies removed
 4. **Modern Icons**: Font Awesome updated to version 6
 

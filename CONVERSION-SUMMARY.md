@@ -28,7 +28,6 @@ The local Font Awesome 4 and micons stylesheets pointed at font files that are n
 - ✅ Skills carousel
 - ✅ Mobile menu toggle
 - ✅ Back to top button
-- ✅ Preloader
 - ✅ All visual styling and layout
 
 ## Project Structure
@@ -41,11 +40,9 @@ The local Font Awesome 4 and micons stylesheets pointed at font files that are n
 │   │   ├── About.jsx
 │   │   ├── Skills.jsx
 │   │   ├── Portfolio.jsx
-│   │   ├── PortfolioModal.jsx
 │   │   ├── Resume.jsx
 │   │   ├── Contact.jsx
 │   │   ├── Footer.jsx
-│   │   ├── Preloader.jsx
 │   │   └── BackToTop.jsx
 │   ├── hooks/
 │   │   └── useActiveSection.js
