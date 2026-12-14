@@ -358,6 +358,11 @@ h1 {
   line-height: 1;
 }
 
+.records .tool-row p {
+  margin: 0;
+  color: var(--text);
+}
+
 .prose p,
 .study p {
   margin: 0 0 1rem;
