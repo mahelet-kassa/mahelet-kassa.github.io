@@ -1,13 +1,13 @@
 export const studies = [
   {
     slug: 'careeros',
-    kicker: 'Software product',
+    kicker: 'Engineering docs',
     title: 'CareerOS',
-    status: 'Foundation is running. The product screens are still empty.',
+    status: 'The engineering knowledge base is published. The product screens are still empty.',
     summary:
-      'A job-search copilot for software engineers. The API, web shell, database, and sign-in path exist. Resume generation, job capture, and match scoring do not.',
+      'CareerOS Engineering Docs is the public record: product, architecture, and decisions, written beside the code. The API and web shell run. The AI features described in the docs are still drafts.',
     links: [
-      { href: 'https://mahelet-kassa.github.io/CareerOS/', label: 'Engineering docs' },
+      { href: 'https://mahelet-kassa.github.io/CareerOS/', label: 'CareerOS Engineering Docs' },
       { href: 'https://github.com/mahelet-kassa/CareerOS', label: 'Source' },
     ],
     sections: [
@@ -15,7 +15,14 @@ export const studies = [
         heading: 'Problem',
         paragraphs: [
           'Software engineers rewrite the same history for every application, and the rewritten version drifts away from the work they actually did. CareerOS is meant to keep a profile of real work, tailor materials from that profile, and track what happens after an application goes out.',
-          'The landing page states the product rule: a generated line has to trace back to a fact in the profile. That rule is the point of the product. It is not implemented yet.',
+          'The product vision calls CareerOS the system of record for one person’s job search: the workspace between wanting a new role and signing an offer. A generated line has to trace back to a fact in the profile. That rule is written down. It is not implemented in the product yet.',
+        ],
+      },
+      {
+        heading: 'The published docs',
+        paragraphs: [
+          'CareerOS Engineering Docs is live at mahelet-kassa.github.io/CareerOS. The pages are Markdown in the repository, reviewed with the code, and published with MkDocs. The set is organized as product, architecture, backend, frontend, AI, data, API, decisions, engineering, and operations. Architecture pages use the C4 model. Decisions are ADRs. Each page is marked current, draft, stub, or stale, so a reader can see what has been checked against the code.',
+          'The current pages include the product vision, requirements, user stories, roadmap, architecture overview, tech stack, backend and frontend overviews, schema, migrations, testing strategy, and the stakeholder changelog. The AI section — retrieval, resume processing, matching, prompts — is marked draft. Those pages describe the design. They are not a claim that the pipeline is running.',
         ],
       },
       {
@@ -30,7 +37,7 @@ export const studies = [
         heading: 'Decisions',
         paragraphs: [
           'Login is a managed identity provider, not a password table in this API. Career history is sensitive, and the engineering time is supposed to go into the product rather than into another auth system. The web client is written against issuer discovery, so Auth0 and another OIDC provider differ by configuration.',
-          'The Gradle wrapper is committed so CI and a laptop run the same build. A stakeholder changelog is kept separate from the engineering journal, and the docs site is published at mahelet-kassa.github.io/CareerOS.',
+          'The recorded structure is a modular monolith plus one AI service, so a model failure cannot take down the transactional API. That service is not in the apps directory. The Gradle wrapper is committed so CI and a laptop run the same build, and the changelog is kept separate from the engineering journal.',
         ],
       },
       {
