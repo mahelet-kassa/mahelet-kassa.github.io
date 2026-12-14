@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs'
+import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 
 const dist = join(process.cwd(), 'dist')
@@ -49,15 +49,21 @@ for (const host of forbiddenHosts) {
 }
 
 const maxImageBytes = 400 * 1024
+const maxFontBytes = 500 * 1024
 function walk(dir) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const full = join(dir, entry.name)
     if (entry.isDirectory()) {
       walk(full)
     } else if (/\.(jpe?g|png|webp)$/i.test(entry.name)) {
-      const size = readFileSync(full).length
+      const size = statSync(full).size
       if (size > maxImageBytes) {
         failures.push(`${full} is ${size} bytes; photos must be ${maxImageBytes} bytes or smaller`)
+      }
+    } else if (/\.(woff2?|ttf|otf|eot|svg)$/i.test(entry.name)) {
+      const size = statSync(full).size
+      if (size > maxFontBytes) {
+        failures.push(`${full} is ${size} bytes; a font file must be ${maxFontBytes} bytes or smaller`)
       }
     }
   }

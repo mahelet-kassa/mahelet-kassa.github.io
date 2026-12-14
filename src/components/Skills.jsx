@@ -14,7 +14,7 @@ const Skills = () => {
     { icon: 'devicon-spring-plain colored', name: 'Spring Boot' },
     { icon: 'devicon-postgresql-plain colored', name: 'PostgreSQL' },
     { icon: 'devicon-mongodb-plain colored', name: 'MongoDB' },
-    { icon: 'devicon-amazonwebservices-original colored', name: 'AWS' },
+    { icon: 'devicon-amazonwebservices-plain colored', name: 'AWS' },
     { icon: 'devicon-docker-plain colored', name: 'Docker' },
     { icon: 'devicon-git-plain colored', name: 'Git' },
     { icon: 'devicon-ruby-plain colored', name: 'Ruby' },
