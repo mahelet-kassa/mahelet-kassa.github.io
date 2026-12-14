@@ -26,6 +26,28 @@ if (!assets.some((name) => name.startsWith('index-') && name.endsWith('.css'))) 
   failures.push('dist/assets is missing the compiled stylesheet')
 }
 
+const forbiddenHosts = [
+  'cdnjs.cloudflare.com',
+  'fonts.googleapis.com',
+  'fonts.gstatic.com',
+  'cdn.jsdelivr.net',
+  'code.jquery.com',
+  'cdn.rawgit.com',
+  'unpkg.com',
+]
+const builtText = [html]
+for (const name of assets) {
+  if (name.endsWith('.js') || name.endsWith('.css')) {
+    builtText.push(readFileSync(join(dist, 'assets', name), 'utf8'))
+  }
+}
+const combined = builtText.join('\n')
+for (const host of forbiddenHosts) {
+  if (combined.includes(host)) {
+    failures.push(`the built site still requests ${host}`)
+  }
+}
+
 if (failures.length > 0) {
   for (const failure of failures) {
     console.error(failure)

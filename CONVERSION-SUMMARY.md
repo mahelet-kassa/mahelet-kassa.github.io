@@ -11,15 +11,15 @@ Your portfolio website has been successfully converted from jQuery/vanilla JavaS
 - **After**: Component-based React application with Vite
 
 ### Dependencies Removed
-- ❌ jQuery 2.1.3 (security risk)
-- ❌ jQuery plugins (Magnific Popup, Owl Carousel, Waypoints, etc.)
-- ❌ Old Font Awesome 4.7.0
+- ❌ jQuery 2.1.3 and its plugins (they are not in the repository)
+
+The local Font Awesome 4 and micons stylesheets pointed at font files that are not in the repository. The React icons use Font Awesome 6, so those stylesheets are removed.
 
 ### Dependencies Added
 - ✅ React 18.2.0
 - ✅ React DOM 18.2.0
 - ✅ Vite 5.0.8 (modern build tool)
-- ✅ Font Awesome 6.4.0 (updated)
+- ✅ Font Awesome 6 and Devicon, compiled into the Vite build
 
 ### Functionality Preserved
 - ✅ Smooth scrolling navigation

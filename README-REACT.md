@@ -33,7 +33,7 @@ Production is [https://mahelet-kassa-github-io.vercel.app/](https://mahelet-kass
 - **Frontend Framework**: React 18
 - **Build Tool**: Vite
 - **Styling**: CSS3 (preserved from original)
-- **Icons**: Font Awesome 6, Material Icons, Devicons
+- **Icons**: Font Awesome 6 and Devicon, bundled by Vite
 - **Fonts**: Poppins, Lora
 
 ## 🚀 Getting Started

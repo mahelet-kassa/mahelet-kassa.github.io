@@ -26,3 +26,7 @@ jobs:
             echo "Production is serving source JSX instead of the Vite build."
             exit 1
           fi
+          if grep -E -q 'cdnjs.cloudflare.com|fonts.googleapis.com|fonts.gstatic.com|cdn.jsdelivr.net|code.jquery.com|cdn.rawgit.com|unpkg.com' /tmp/portfolio.html; then
+            echo "Production HTML still names a public CDN."
+            exit 1
+          fi

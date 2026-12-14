@@ -15,7 +15,7 @@
 | Install | `package-lock.json` and `package.json` disagree, or the registry was unreachable. |
 | Lint | The React source broke an ESLint rule. The site may still build. |
 | Build | Vite could not compile. Nothing should be published from that commit. |
-| Verify | The compiler succeeded and the HTML is wrong: missing canonical URL, missing bundle, or still loading `/src/main.jsx`. |
+| Verify | The compiler succeeded and the output is wrong: missing canonical URL, missing bundle, still loading `/src/main.jsx`, or still naming a public icon CDN. |
 | Audit | A high advisory is in a production dependency. Development-tool advisories do not fail this step. |
 
 ## Investigate the live site
