@@ -8,8 +8,8 @@ const WorkIndex = () => {
       <p className="kicker">Work</p>
       <h1>Selected systems</h1>
       <p className="lede">
-        Four longer studies, then earlier applications. Each study says what exists in the
-        repository and what does not.
+        CareerOS, AgentForge, Zoma, and Tillred, then the earlier applications. A study
+        is useful when it says what is running and what is still ahead.
       </p>
 
       <div className="study-index">

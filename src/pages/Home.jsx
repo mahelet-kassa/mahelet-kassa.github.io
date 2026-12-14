@@ -6,13 +6,15 @@ const Home = () => {
   return (
     <>
       <section className="hero">
-        <p className="kicker">Software engineer · AI and intelligent systems · Boston</p>
-        <h1>Engineering intelligent systems.</h1>
-        <p className="statement">Solving real-world problems.</p>
+        <p className="kicker">Software engineer · Boston</p>
+        <h1>The system around the problem.</h1>
+        <p className="statement">Code, a company, and applied AI still in the open.</p>
         <p className="lede">
-          I design a system around a problem, connect the parts that have to work together,
-          and ship something a person can use. That has meant product code, and it has meant
-          a coffee business I built and then handed to my parents.
+          From 2020 to 2025 I was a software engineer at Blue Cross Blue Shield of
+          Massachusetts, in a regulated platform that had to keep working while it changed.
+          I have shipped my own applications. I started Zoma Coffee Roaster and handed the
+          company to my parents. Applied AI is the next system, and the studies say exactly
+          how far it is.
         </p>
         <div className="actions">
           <Link className="button" to="/work">
@@ -42,19 +44,21 @@ const Home = () => {
 
       <section className="band split">
         <div>
-          <h2>How the work fits together</h2>
+          <h2>One practice, three records</h2>
           <p>
-            Software projects show that I can design and build a product. Zoma shows that I
-            can stand up an operation when the pieces are suppliers, packaging, a brand, and
-            a sales path. The AI work is the same habit pointed at software that has to
-            retrieve, decide, and stop.
+            At Blue Cross the work was an enterprise application: a legacy Angular platform
+            moving to React, Java and Spring Boot, and the care a regulated system requires.
+            Zoma was the same kind of problem outside of software: suppliers, packaging, a
+            brand, and a way to sell, then a clean handoff to the people who run it.
+            CareerOS and AgentForge are the intelligent systems. They are early, and they
+            already have a rule. A generated line has to trace to a real fact. A clinical
+            answer has to stop when the chart does not support it.
           </p>
         </div>
         <ul className="plain-list">
-          <li>Application and API design</li>
-          <li>Integrations with a hard boundary</li>
-          <li>Cloud deployment when the app needs it</li>
-          <li>A business built and handed over, not a café</li>
+          <li>Enterprise software in a regulated environment</li>
+          <li>A specialty coffee business, handed to my parents</li>
+          <li>Applied AI, with the unfinished work labeled</li>
         </ul>
       </section>
     </>
