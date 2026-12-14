@@ -29,7 +29,7 @@ The repository and the live site disagreed.
 
 **Delete the unused template.** `js/main.js` posted to `inc/sendEmail.php` after that file was already gone. The React page never imported `js/`, `extras.html`, or the Grunt config. Those files, and the notes that told a reader to add jQuery from a CDN, are removed so the repository matches the site that actually ships.
 
-**Bundle icons.** Font Awesome and Devicon are dependencies of the build. The content security policy can then allow only this origin. The page no longer waits on three public CDNs to draw its icons. Devicon's package is a full icon font, about 1.2 MB, plus a 5.5 MB SVG. The site uses twenty of those marks, so `scripts/subset-devicon.py` keeps only those glyphs. The AWS mark is `amazonwebservices-plain`. That package has a color for `amazonwebservices-original` and no glyph for it.
+**Bundle icons.** Font Awesome and Devicon are dependencies of the build. The content security policy can then allow only this origin. The page no longer waits on three public CDNs to draw its icons. Devicon's package is a full icon font, about 1.2 MB, plus a 5.5 MB SVG. The site uses twenty of those marks, so `scripts/subset-devicon.py` keeps only those glyphs. The AWS mark is `amazonwebservices-plain`. That package has a color for `amazonwebservices-original` and no glyph for it. Font Awesome is the same shape: twelve icons, not the full solid and brands sets (`scripts/subset-fontawesome.py`). Text faces ship one file each. Poppins is woff2. Lora has no woff2 in this set, so it stays woff.
 
 **Do not merge on every slice.** The branch `portfolio-production-pipeline` collects the work. CI runs on every push to that branch. Production changes when the branch is merged at the end.
 

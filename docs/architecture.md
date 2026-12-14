@@ -107,7 +107,7 @@ The workload is files. A CDN scales it for personal traffic without an applicati
 - Hashed files in `assets/` can be cached for a year. `index.html` is revalidated.
 - S3 versioning, after apply, keeps replaced objects for 30 days.
 - Rollback on Vercel is a redeploy of the previous commit. Rollback on AWS is a re-run of the deploy workflow on the previous commit.
-- Icon fonts used to load from cdnjs, Google Fonts, and jsDelivr. Those requests now fail closed inside the build: if the packages are present at build time, the visitor does not need those networks. `npm run verify` fails when the compiled files still name those hosts, or when a font file is larger than 500 KB. The skill marks are a 20-glyph Devicon subset, not the full package font.
+- Icon fonts used to load from cdnjs, Google Fonts, and jsDelivr. Those requests now fail closed inside the build: if the packages are present at build time, the visitor does not need those networks. `npm run verify` fails when the compiled files still name those hosts, or when a font file is larger than 500 KB. The skill marks are a 20-glyph Devicon subset, and the interface icons are a Font Awesome subset. Text faces ship one file each.
 - The jQuery scripts, `extras.html`, and the notes that recommended loading libraries from a CDN are not part of this application. The contact path is the `mailto:` link in the React page.
 - GitHub Pages is not a standby for Vercel. It serves uncompiled source.
 
