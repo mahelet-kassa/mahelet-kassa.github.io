@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="footer-content">
           <div className="footer-brand">
             <h3>Mahelet Kassa</h3>
-            <p>Full Stack Software Engineer</p>
+            <p>Full-stack engineer · Boston</p>
           </div>
 
           <div className="footer-social">

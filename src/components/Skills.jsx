@@ -26,12 +26,10 @@ const Skills = () => {
 
   return (
     <section id="skills" className="skills-section">
-      <div className="skills-overlay"></div>
       <div className="skills-container">
-        <div className="skills-header">
-          <h5>Technical Skills</h5>
-          <h2>Technologies I Work With</h2>
-          <p>Building modern, scalable applications with these tools and technologies</p>
+        <div className="section-header">
+          <span className="section-label">Stack</span>
+          <h2 className="section-title">Tools I ship with</h2>
         </div>
         
         <div className="skills-grid">

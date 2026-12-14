@@ -14,11 +14,10 @@ const Header = ({ activeSection }) => {
   }, [])
 
   const navItems = [
-    { id: 'intro', label: 'Home', href: '#intro' },
     { id: 'about', label: 'About', href: '#about' },
     { id: 'skills', label: 'Skills', href: '#skills' },
-    { id: 'portfolio', label: 'Portfolio', href: '#portfolio' },
-    { id: 'resume', label: 'Resume', href: '#resume' },
+    { id: 'portfolio', label: 'Work', href: '#portfolio' },
+    { id: 'resume', label: 'Experience', href: '#resume' },
     { id: 'contact', label: 'Contact', href: '#contact' },
   ]
 

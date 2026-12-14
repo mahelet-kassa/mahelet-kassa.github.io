@@ -33,9 +33,9 @@ const Contact = () => {
       <div className="contact-container">
         <div className="section-header">
           <span className="section-label">Contact</span>
-          <h2 className="section-title">Let's Connect</h2>
+          <h2 className="section-title">Say hello.</h2>
           <p className="section-subtitle">
-            I'm always open to discussing new opportunities, projects, or just having a chat about technology.
+            Open to roles, collaborations, and a straight conversation about what you are building.
           </p>
         </div>
 

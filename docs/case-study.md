@@ -27,6 +27,8 @@ The repository and the live site disagreed.
 
 **Ship one copy of each photo.** The old stylesheet and the React stylesheet both pointed at the hero and skills images, and the skills image was a 6000-pixel file drawn at 5% opacity. The legacy rules no longer request those files. The copies in `public/images/` are resized for the layout. Screenshots the page does not render are not in that folder.
 
+**Replace the 2016 theme.** The page no longer loads the Kards stylesheet. The layout is a dark, single-column engineer portfolio: Lora for titles, Poppins for text, and a mint accent. The facts are unchanged. The hero describes a full-stack engineer studying applied AI, which is what the About section already said. The loading splash is gone.
+
 **Let the React sections own their backgrounds.** The old rules for `#about` and `#portfolio` set a white background. The React titles in those sections are white, so the text disappeared into the page. Those id rules, and the padding overrides on skills, resume, and contact, are removed. Each section uses the background in `src/index.css`.
 
 **Let the React header own the navigation.** The 2016 stylesheet set `.menu-toggle` to `display: block` and floated it, so the menu button sat on top of the hero on every screen width. Those header rules are removed. The old `#intro` rule also forced `display: table`, and the hero had no space under the fixed bar, so the greeting started behind the navigation. The hero is a flex layout again, with room below the bar. The Owl Carousel and Magnific Popup stylesheet is removed too. The page does not use either library.

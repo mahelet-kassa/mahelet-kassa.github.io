@@ -30,9 +30,8 @@ const Resume = () => {
     <section id="resume" className="resume-section">
       <div className="resume-container">
         <div className="section-header">
-          <span className="section-label">Resume</span>
-          <h2 className="section-title">Experience & Education</h2>
-          <p className="section-subtitle">My professional journey and qualifications</p>
+          <span className="section-label">Experience</span>
+          <h2 className="section-title">Where the work has been</h2>
         </div>
 
         <div className="resume-grid">

@@ -19,9 +19,9 @@ const Portfolio = () => {
     <section id="portfolio" className="portfolio-section">
       <div className="portfolio-container">
         <div className="section-header">
-          <span className="section-label">Portfolio</span>
-          <h2 className="section-title">Featured Projects</h2>
-          <p className="section-subtitle">A selection of my recent work and personal projects</p>
+          <span className="section-label">Work</span>
+          <h2 className="section-title">Selected systems</h2>
+          <p className="section-subtitle">Shipped applications, from the storefront to the reservation desk.</p>
         </div>
 
         <div className="portfolio-grid">

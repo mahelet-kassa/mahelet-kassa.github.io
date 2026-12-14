@@ -5,8 +5,8 @@ const About = () => {
     <section id="about" className="about-section">
       <div className="about-container">
         <div className="section-header">
-          <span className="section-label">About Me</span>
-          <h2 className="section-title">Get To Know Me</h2>
+          <span className="section-label">About</span>
+          <h2 className="section-title">Engineer, learning the model side.</h2>
         </div>
 
         <div className="about-grid">
@@ -14,11 +14,10 @@ const About = () => {
             <div className="image-wrapper">
               <img src="images/Mahi-profile.jpg" alt="Mahelet Kassa - Full Stack Software Engineer" loading="lazy" />
             </div>
-            <div className="image-decoration"></div>
           </div>
 
           <div className="about-text">
-            <h3>Full Stack Software Engineer based in Boston</h3>
+            <h3>Full-stack engineer in Boston</h3>
             <p>
               I'm a Full Stack Software Engineer with a Bachelor's in Computer Science and 
               Business Administration. I combine strong technical expertise with a deep understanding
