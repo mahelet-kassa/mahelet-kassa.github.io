@@ -2,6 +2,8 @@
 
 A static personal site built with React 18 and Vite. The browser downloads HTML, CSS, JavaScript, and images. There is no application server, database, or contact API. The contact links open the visitor's email client.
 
+The design, the decisions, and the operating steps are in [docs/architecture.md](docs/architecture.md), [docs/case-study.md](docs/case-study.md), and [docs/operations.md](docs/operations.md).
+
 ## Production
 
 The live site is [https://mahelet-kassa-github-io.vercel.app/](https://mahelet-kassa-github-io.vercel.app/).

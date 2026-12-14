@@ -1,0 +1,37 @@
+# Case study
+
+This portfolio was already a React and Vite site on Vercel. The engineering work was to make that hosting explainable, and to add only the cloud pieces the site actually needs.
+
+## What we found
+
+The repository and the live site disagreed.
+
+- Vercel served the compiled app.
+- GitHub Pages served `index.html` pointing at `/src/main.jsx`, which browsers do not run.
+- The README named `maheletkassa.com`. DNS has no such name, and the `.com` registry has no registration for it.
+- A PHP mailer from the original template was still in git and addressed someone else's inbox. The React app never called it.
+- Security rules were written as HTML meta tags. Browsers do not enforce frame and content-type rules from those tags.
+- Nothing in git built, linted, or checked the production files. A Vercel rebuild could happen without a workflow log in the repository.
+
+## Decisions
+
+**Keep the application static.** A server, a database, a container cluster, or an API gateway would bill and operate processes this page does not call. The fitting services are object storage and a CDN.
+
+**Leave Vercel as the public host until AWS serves the same bytes.** Terraform describes a private S3 bucket and CloudFront. Applying it needs an AWS account, which this machine does not have. The preview hostname is for comparison. It is not the canonical URL.
+
+**Skip Route 53 and a custom certificate for now.** A hosted zone costs money every month, and a certificate needs a domain you can prove you control. CloudFront's default hostname already has a certificate. `maheletkassa.com` becomes the canonical name after it is registered and DNS points at the host.
+
+**Put the deploy identity in OIDC, not in an access key.** When the AWS path is applied, GitHub Actions assumes one role that can write one bucket and invalidate one distribution. The trust policy names this repository and `master` only.
+
+**Gate CI on the artifact, not only on a successful compiler exit.** `scripts/verify-build.mjs` fails the job if the built HTML still loads source JSX or is missing the canonical URL. A production-dependency audit fails the job on high findings in the packages visitors receive. Vite's remaining advisory needs Vite 8, which is a separate upgrade.
+
+**Bundle icons.** Font Awesome and Devicon are dependencies of the build. The content security policy can then allow only this origin. The page no longer waits on three public CDNs to draw its icons. The Devicon file is about 1.2 MB because that package ships a full icon font and no smaller woff2 cut. That size is the cost of drawing the skill marks without jsDelivr.
+
+**Do not merge on every slice.** The branch `portfolio-production-pipeline` collects the work. CI runs on every push to that branch. Production changes when the branch is merged at the end.
+
+## What is intentionally absent
+
+- A contact API, rate limiting, and a database. There is no form submission.
+- A model API, MCP server, or workflow tool. Nothing in the product calls one. When that feature exists, the browser will call an API we control, and the model key will stay server-side.
+- Kubernetes, a VPC, and a load balancer. They do not match a file workload.
+- A second production cloud beside Vercel. Azure Static Web Apps or Google Cloud Storage plus Cloud CDN teach the same shape and are comparisons, not extra production stacks.

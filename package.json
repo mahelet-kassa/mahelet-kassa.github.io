@@ -16,6 +16,8 @@
     "verify": "node scripts/verify-build.mjs"
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.5.2",
+    "devicon": "^2.16.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
