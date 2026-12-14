@@ -5,7 +5,6 @@ export const useActiveSection = () => {
 
   useEffect(() => {
     const sections = document.querySelectorAll('section[id]')
-    const navLinks = document.querySelectorAll('#main-nav-wrap a')
 
     const handleScroll = () => {
       const scrollPosition = window.scrollY + 200

@@ -252,8 +252,7 @@ input {
   border-top: 1px solid var(--line);
 }
 
-.about-grid,
-.resume-grid {
+.about-grid {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
   gap: 3rem;
@@ -276,6 +275,7 @@ input {
 .about-text h3,
 .column-title,
 .card-title,
+.role-title,
 .contact-title {
   margin: 0 0 0.75rem;
   font-size: 1.15rem;
@@ -283,8 +283,9 @@ input {
 }
 
 .about-text p,
-.timeline-description,
 .card-description,
+.role-org,
+.role-points,
 .contact-cta p {
   margin: 0 0 1rem;
   color: var(--muted);
@@ -299,9 +300,7 @@ input {
 }
 
 .detail-label,
-.card-category,
-.timeline-period,
-.timeline-company {
+.role-period {
   display: block;
   color: var(--muted);
   font-size: 0.78rem;
@@ -356,11 +355,7 @@ input {
   flex-direction: column;
 }
 
-.card-overlay {
-  padding: 0.85rem 1.15rem 0;
-}
-
-.card-image img {
+.portfolio-card img {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
@@ -375,16 +370,27 @@ input {
   flex: 1;
 }
 
-.card-links,
-.timeline-skills {
+.card-title,
+.role-title {
+  margin-bottom: 0;
+}
+
+.stack-list,
+.card-links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card-links {
   margin-top: auto;
 }
 
-.card-link,
-.skill-tag {
+.stack-list li,
+.card-link {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.25rem 0.65rem;
@@ -392,38 +398,48 @@ input {
   font-size: 0.8rem;
 }
 
-.view-btn {
-  align-self: flex-start;
-  border: 0;
-  background: transparent;
-  color: var(--accent);
-  padding: 0;
-  cursor: pointer;
+.role + .role {
+  margin-top: 1.75rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
 }
 
-.resume-grid {
+.role-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.role-org {
+  margin: 0.35rem 0 0;
+}
+
+.role-points {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.role-points li + li {
+  margin-top: 0.35rem;
+}
+
+.study-grid {
+  display: grid;
   grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.study-card {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
 }
 
 .column-title {
   display: flex;
   align-items: center;
   gap: 0.55rem;
-}
-
-.column-title-follow {
-  margin-top: 2.5rem;
-}
-
-.timeline-item + .timeline-item {
-  margin-top: 1.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
-}
-
-.timeline-title {
-  margin: 0.35rem 0 0.15rem;
-  font-size: 1.05rem;
 }
 
 .contact-grid {
@@ -503,66 +519,17 @@ input {
   color: var(--accent-ink);
 }
 
-body.modal-open {
-  overflow: hidden;
-}
-
-.portfolio-modal-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 40;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-  background: rgba(0, 0, 0, 0.72);
-}
-
-.portfolio-modal-panel {
-  width: min(40rem, 100%);
-  max-height: min(80vh, 44rem);
-  overflow: auto;
-  padding: 1.5rem;
-  border: 1px solid var(--line);
-  border-radius: 1.1rem;
-  background: var(--raised);
-}
-
-.portfolio-modal-panel h4,
-.portfolio-modal-panel h5 {
-  margin: 0 0 0.6rem;
-  font-family: "lora-regular", serif;
-  font-weight: 400;
-  font-size: 1.7rem;
-}
-
-.portfolio-modal-panel p,
-.portfolio-modal-panel li {
-  color: var(--muted);
-}
-
-.portfolio-modal-panel ul {
-  margin: 0 0 1rem;
-  padding-left: 1.1rem;
-}
-
-.link-box {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.25rem;
-}
-
-.link-box a {
-  color: var(--accent);
-}
-
 @media (max-width: 900px) {
   .about-grid,
-  .resume-grid,
+  .study-grid,
   .portfolio-grid,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .role-head {
+    flex-direction: column;
+    gap: 0.25rem;
   }
 
   .skills-grid {

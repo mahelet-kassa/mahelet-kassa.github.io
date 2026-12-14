@@ -19,15 +19,14 @@ const About = () => {
           <div className="about-text">
             <h3>Full-stack engineer in Boston</h3>
             <p>
-              I'm a Full Stack Software Engineer with a Bachelor's in Computer Science and 
-              Business Administration. I combine strong technical expertise with a deep understanding
-              of business operations to build software solutions that are both effective and aligned
-              with organizational goals.
+              I'm a full-stack engineer in Boston with a B.S. in Computer Science and
+              Business Administration from Messiah University. At Blue Cross Blue Shield
+              of Massachusetts I worked on React, Angular, Java, and cloud systems in a
+              regulated environment.
             </p>
             <p>
-              I'm currently expanding my skills in AI and machine learning as part of my ongoing 
-              learning journey. My goal is to create applications that enhance company productivity, 
-              efficiency, and social impact.
+              I'm studying applied machine learning so the systems I build can do more
+              than move data around.
             </p>
             
             <div className="about-details">
@@ -36,8 +35,8 @@ const About = () => {
                 <span className="detail-value">Boston, MA</span>
               </div>
               <div className="detail-item">
-                <span className="detail-label">Experience</span>
-                <span className="detail-value">Full Stack Development</span>
+                <span className="detail-label">Recent role</span>
+                <span className="detail-value">Software Engineer, BCBS Massachusetts</span>
               </div>
               <div className="detail-item">
                 <span className="detail-label">Education</span>

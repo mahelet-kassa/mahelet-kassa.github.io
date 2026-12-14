@@ -1,106 +1,100 @@
 import React from 'react'
 
+const roles = [
+  {
+    title: 'Software Engineer',
+    org: 'Blue Cross Blue Shield of Massachusetts',
+    period: 'April 2020 – December 2025',
+    points: [
+      'Contributed to an enterprise migration from a legacy Angular application to React, refactoring components with the UX team.',
+      'Designed cloud architectures for modernizing legacy systems with Spring Boot and TAS.',
+      'Built and deployed applications with React, Angular, Node.js, and Java, and mentored interns through interviews and onboarding.',
+      'Contributed to monitoring tools and dashboards for API performance and data integrity.',
+    ],
+    skills: ['React', 'Angular', 'Java', 'Spring Boot', 'AWS'],
+  },
+  {
+    title: 'Website and Assessment Coordinator',
+    org: 'Messiah College · Mechanicsburg, PA',
+    period: 'August 2017 – May 2018',
+    points: [
+      'Maintained databases and web platforms, improving data integrity, accessibility, and the user experience.',
+      'Kept data collection and reporting accurate and on time.',
+    ],
+  },
+  {
+    title: 'Data Analytics Intern',
+    org: 'HOPE International · Lancaster, PA',
+    period: 'May 2017 – August 2017',
+    points: [
+      'Collected and interpreted data to find trends and correlations.',
+      'Turned that analysis into strategies for decisions and engagement.',
+    ],
+  },
+  {
+    title: 'Information Technology Assistant',
+    org: 'Messiah College · Mechanicsburg, PA',
+    period: 'January 2017 – August 2017',
+    points: [
+      'Diagnosed system errors and kept the IT infrastructure reliable.',
+      'Ran backups and maintained documentation for data integrity and compliance.',
+    ],
+  },
+]
+
 const Resume = () => {
-  const experience = [
-    {
-      title: 'Full Stack Software Engineer',
-      company: 'Professional Experience',
-      period: 'Present',
-      description: 'Developing and maintaining full-stack web applications using React, Angular, Java, Spring Boot, and AWS. Building RESTful APIs, implementing microservices architecture, and deploying cloud-based solutions.',
-      skills: ['React', 'Java', 'Spring Boot', 'AWS', 'PostgreSQL']
-    },
-    {
-      title: 'Software Developer',
-      company: 'Web Development',
-      period: 'Previous',
-      description: 'Created responsive web applications using JavaScript, TypeScript, React, and Node.js. Collaborated with cross-functional teams to deliver high-quality software solutions.',
-      skills: ['JavaScript', 'TypeScript', 'Node.js', 'MongoDB']
-    }
-  ]
-
-  const education = [
-    {
-      degree: "Bachelor's Degree",
-      field: 'Computer Science & Business Administration',
-      description: 'Comprehensive program combining technical computer science fundamentals with business administration principles.'
-    }
-  ]
-
   return (
     <section id="resume" className="resume-section">
-      <div className="resume-container">
-        <div className="section-header">
-          <span className="section-label">Experience</span>
-          <h2 className="section-title">Where the work has been</h2>
-        </div>
+      <div className="section-header">
+        <span className="section-label">Experience</span>
+        <h2 className="section-title">Where the work has been</h2>
+      </div>
 
-        <div className="resume-grid">
-          {/* Experience Column */}
-          <div className="resume-column">
-            <h3 className="column-title">
-              <i className="fa-solid fa-briefcase"></i> Work Experience
-            </h3>
-            <div className="timeline">
-              {experience.map((job, index) => (
-                <div key={index} className="timeline-item">
-                  <div className="timeline-marker"></div>
-                  <div className="timeline-content">
-                    <span className="timeline-period">{job.period}</span>
-                    <h4 className="timeline-title">{job.title}</h4>
-                    <span className="timeline-company">{job.company}</span>
-                    <p className="timeline-description">{job.description}</p>
-                    <div className="timeline-skills">
-                      {job.skills.map((skill, i) => (
-                        <span key={i} className="skill-tag">{skill}</span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
+      <div className="role-list">
+        {roles.map((role) => (
+          <article key={role.title + role.period} className="role">
+            <div className="role-head">
+              <h3 className="role-title">{role.title}</h3>
+              <span className="role-period">{role.period}</span>
+            </div>
+            <p className="role-org">{role.org}</p>
+            <ul className="role-points">
+              {role.points.map((point) => (
+                <li key={point}>{point}</li>
               ))}
-            </div>
-          </div>
+            </ul>
+            {role.skills && (
+              <ul className="stack-list">
+                {role.skills.map((skill) => (
+                  <li key={skill}>{skill}</li>
+                ))}
+              </ul>
+            )}
+          </article>
+        ))}
+      </div>
 
-          {/* Education Column */}
-          <div className="resume-column">
-            <h3 className="column-title">
-              <i className="fa-solid fa-graduation-cap"></i> Education
-            </h3>
-            <div className="timeline">
-              {education.map((edu, index) => (
-                <div key={index} className="timeline-item">
-                  <div className="timeline-marker"></div>
-                  <div className="timeline-content">
-                    <h4 className="timeline-title">{edu.degree}</h4>
-                    <span className="timeline-company">{edu.field}</span>
-                    <p className="timeline-description">{edu.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
+      <div className="study-grid">
+        <article className="study-card">
+          <h3 className="column-title">
+            <i className="fa-solid fa-graduation-cap"></i> Education
+          </h3>
+          <p className="role-title">B.S. Computer Science and Business Administration</p>
+          <p className="role-org">Messiah University · Mechanicsburg, PA · 2018</p>
+        </article>
+        <article className="study-card">
+          <h3 className="column-title">
+            <i className="fa-solid fa-certificate"></i> Training
+          </h3>
+          <p className="role-title">Scrum Master Certified</p>
+          <p className="role-org">Studying applied machine learning alongside the full-stack work.</p>
+        </article>
+      </div>
 
-            <h3 className="column-title column-title-follow">
-              <i className="fa-solid fa-certificate"></i> Certifications
-            </h3>
-            <div className="timeline">
-              <div className="timeline-item">
-                <div className="timeline-marker"></div>
-                <div className="timeline-content">
-                  <h4 className="timeline-title">Continuous Learning</h4>
-                  <span className="timeline-company">Professional Development</span>
-                  <p className="timeline-description">
-                    Actively expanding skills in AI/ML, cloud technologies, and modern development practices.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="resume-download">
-          <a href="/MAHELET KASSA.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-large">
-            <i className="fa-solid fa-download"></i> Download Full Resume
-          </a>
-        </div>
+      <div className="resume-download">
+        <a href="/MAHELET KASSA.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-large">
+          <i className="fa-solid fa-download"></i> Download Full Resume
+        </a>
       </div>
     </section>
   )
