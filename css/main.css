@@ -1265,11 +1265,6 @@ button::-moz-focus-inner, input::-moz-focus-inner {
  *
  * -------------------------------------------------------------------
  */
-#about {
-	background: #FFFFFF;
-	padding-top: 12rem;
-	padding-bottom: 15rem;
-}
 #about .section-intro {
 	margin-bottom: 3rem;
 }
@@ -1396,11 +1391,6 @@ button::-moz-focus-inner, input::-moz-focus-inner {
  *
  * -------------------------------------------------------------------
  */
-#resume {
-	padding-top: 12rem;
-	padding-bottom: 12rem;
-}
-
 #resume .resume-header {
 	text-align: center;
 }
@@ -1565,11 +1555,6 @@ button::-moz-focus-inner, input::-moz-focus-inner {
  *
  * -------------------------------------------------------------------
  */
-#portfolio {
-	background: #FFFFFF;
-	padding-top: 12rem;
-	padding-bottom: 12rem;
-}
 #portfolio .portfolio-content {
 	margin-top: 4.8rem;
 }
@@ -1914,12 +1899,6 @@ button::-moz-focus-inner, input::-moz-focus-inner {
  *
  * -------------------------------------------------------------------
  */
-#skills {
-	padding-top: 12rem;
-	padding-bottom: 12rem;
-	color: white;
-	position: relative;
-}
 #skills .overlay {
 	position: absolute;
 	top: 0;
@@ -2122,11 +2101,6 @@ button::-moz-focus-inner, input::-moz-focus-inner {
  *
  * -------------------------------------------------------------------
  */
-#contact {
-	background: #151515;
-	padding-top: 12rem;
-	padding-bottom: 7.2rem;
-}
 #contact .section-intro h1 {
 	color: white;
 }

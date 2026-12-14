@@ -27,6 +27,8 @@ The repository and the live site disagreed.
 
 **Ship one copy of each photo.** The old stylesheet and the React stylesheet both pointed at the hero and skills images, and the skills image was a 6000-pixel file drawn at 5% opacity. The legacy rules no longer request those files. The copies in `public/images/` are resized for the layout. Screenshots the page does not render are not in that folder.
 
+**Let the React sections own their backgrounds.** The old rules for `#about` and `#portfolio` set a white background. The React titles in those sections are white, so the text disappeared into the page. Those id rules, and the padding overrides on skills, resume, and contact, are removed. Each section uses the background in `src/index.css`.
+
 **Let the React header own the navigation.** The 2016 stylesheet set `.menu-toggle` to `display: block` and floated it, so the menu button sat on top of the hero on every screen width. Those header rules are removed. The old `#intro` rule also forced `display: table`, and the hero had no space under the fixed bar, so the greeting started behind the navigation. The hero is a flex layout again, with room below the bar. The Owl Carousel and Magnific Popup stylesheet is removed too. The page does not use either library.
 
 **Delete the unused template.** `js/main.js` posted to `inc/sendEmail.php` after that file was already gone. The React page never imported `js/`, `extras.html`, or the Grunt config. Those files, and the notes that told a reader to add jQuery from a CDN, are removed so the repository matches the site that actually ships.
