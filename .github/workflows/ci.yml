@@ -30,3 +30,9 @@ jobs:
 
       - name: Build the static site
         run: npm run build
+
+      - name: Verify the built files
+        run: npm run verify
+
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=high

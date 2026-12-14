@@ -1,0 +1,28 @@
+name: Uptime
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Public site returns the built app
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request the production URL
+        run: |
+          url="https://mahelet-kassa-github-io.vercel.app/"
+          code="$(curl -fsS -o /tmp/portfolio.html -w "%{http_code}" --max-time 20 "$url")"
+          echo "HTTP ${code} ${url}"
+          test "${code}" = "200"
+          grep -q 'id="root"' /tmp/portfolio.html
+          grep -q '/assets/index-' /tmp/portfolio.html
+          grep -q 'rel="canonical" href="https://mahelet-kassa-github-io.vercel.app/"' /tmp/portfolio.html
+          if grep -q '/src/main.jsx' /tmp/portfolio.html; then
+            echo "Production is serving source JSX instead of the Vite build."
+            exit 1
+          fi
