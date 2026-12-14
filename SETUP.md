@@ -60,7 +60,7 @@ src/
 public/
 ├── images/         # All images
 ├── favicon.png
-└── Mahelet_Kassa_Resume.pdf
+└── MAHELET KASSA.pdf
 ```
 
 ## Important Notes

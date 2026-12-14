@@ -39,6 +39,8 @@ The repository and the live site disagreed.
 
 **Bundle icons.** Font Awesome and Devicon are dependencies of the build. The content security policy can then allow only this origin. The page no longer waits on three public CDNs to draw its icons. Devicon's package is a full icon font, about 1.2 MB, plus a 5.5 MB SVG. The site uses twenty of those marks, so `scripts/subset-devicon.py` keeps only those glyphs. The AWS mark is `amazonwebservices-plain`. That package has a color for `amazonwebservices-original` and no glyph for it. Font Awesome is the same shape: twelve icons, not the full solid and brands sets (`scripts/subset-fontawesome.py`). Text faces ship one file each. Poppins is woff2. Lora has no woff2 in this set, so it stays woff. The layout uses Lora regular and Poppins regular only, so the bold, medium, semibold, and italic files are gone. The Kards stylesheets, the splash component, and the unused hero and skills photos are gone with them.
 
+**Publish one resume file.** The page links `public/MAHELET KASSA.pdf`. A second, unlinked resume and the duplicate resume and favicon at the repository root are removed, so the deploy matches those links. The portrait file is 165 by 181 pixels. There is no larger source in the repository, so that photo stays as it is.
+
 **Do not merge on every slice.** The branch `portfolio-production-pipeline` collects the work. CI runs on every push to that branch. Production changes when the branch is merged at the end.
 
 ## What is intentionally absent

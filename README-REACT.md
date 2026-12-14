@@ -85,7 +85,7 @@ mahelet-kassa.github.io/
 ├── public/                 # Static assets
 │   ├── images/            # Image files
 │   ├── favicon.png
-│   └── Mahelet_Kassa_Resume.pdf
+│   └── MAHELET KASSA.pdf
 ├── src/
 │   ├── components/        # React components
 │   │   ├── Header.jsx

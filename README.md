@@ -46,8 +46,8 @@ npm run preview
 
 ```
 src/                  React components, styles, and portfolio data
-public/               Images, favicon, and resume PDFs copied as-is
-css/                  Original stylesheets imported by the app
+public/               Images, favicon, and the resume PDF
+css/                  Lora and Poppins
 vercel.json           Production response headers
 .github/workflows/    Lint and build
 ```

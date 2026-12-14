@@ -56,7 +56,7 @@ The local Font Awesome 4 and micons stylesheets pointed at font files that are n
 ├── public/
 │   ├── images/              # All images
 │   ├── favicon.png
-│   └── Mahelet_Kassa_Resume.pdf
+│   └── MAHELET KASSA.pdf
 ├── css/                     # Original CSS (preserved)
 ├── vite.config.js
 ├── package.json
