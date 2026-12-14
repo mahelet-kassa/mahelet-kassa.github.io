@@ -6,7 +6,7 @@ A static personal site built with React 18 and Vite. The browser downloads HTML,
 
 The live site is [https://mahelet-kassa-github-io.vercel.app/](https://mahelet-kassa-github-io.vercel.app/).
 
-Vercel builds this repository and serves the Vite output. Response headers for that host are in `vercel.json`, so the header policy is reviewed with the code. GitHub Actions (`.github/workflows/ci.yml`) runs lint, `npm run build`, `npm run verify`, and `npm audit --omit=dev` on pull requests and on pushes to `master`. CI uses `package-lock.json`. The production audit covers the packages that ship in the site. Dependabot opens weekly pull requests for the remaining development tools.
+Vercel builds this repository and serves the Vite output. Response headers for that host are in `vercel.json`, so the header policy is reviewed with the code. GitHub Actions (`.github/workflows/ci.yml`) runs lint, `npm run build`, `npm run verify`, and `npm audit --omit=dev` on every push and pull request. CI uses `package-lock.json`. The production audit covers the packages that ship in the site. Dependabot opens weekly pull requests for the remaining development tools.
 
 `.github/workflows/uptime.yml` requests the live URL every six hours. It fails when the response is not HTTP 200, when the HTML is missing the compiled script, or when the page is the uncompiled source.
 
