@@ -1,52 +1,102 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
+const toolGroups = [
+  {
+    label: 'Interfaces',
+    tools: [
+      ['devicon-react-original colored', 'React'],
+      ['devicon-typescript-plain colored', 'TypeScript'],
+      ['devicon-javascript-plain colored', 'JavaScript'],
+      ['devicon-angularjs-plain colored', 'Angular'],
+    ],
+  },
+  {
+    label: 'Services',
+    tools: [
+      ['devicon-java-plain colored', 'Java'],
+      ['devicon-spring-plain colored', 'Spring Boot'],
+      ['devicon-nodejs-plain colored', 'Node.js'],
+      ['devicon-express-original', 'Express'],
+    ],
+  },
+  {
+    label: 'Data and delivery',
+    tools: [
+      ['devicon-postgresql-plain colored', 'PostgreSQL'],
+      ['devicon-mongodb-plain colored', 'MongoDB'],
+      ['devicon-amazonwebservices-plain colored', 'AWS'],
+      ['devicon-docker-plain colored', 'Docker'],
+    ],
+  },
+]
+
 const AboutPage = () => {
   return (
-    <article className="page">
+    <article className="page about-page">
       <p className="kicker">About</p>
-      <h1>I build software. I have also had to run the business.</h1>
-      <div className="about-layout">
-        <img
-          src="/images/Mahi-profile.jpg"
-          alt="Mahelet Kassa"
-          width="165"
-          height="181"
-        />
-        <div className="prose">
+      <h1>Engineer, learning the model side.</h1>
+
+      <div className="about-grid">
+        <div className="image-wrapper">
+          <img src="/images/Mahi-profile.jpg" alt="Mahelet Kassa" />
+        </div>
+        <div>
+          <h2>Full-stack engineer in Boston</h2>
           <p>
-            I am a software engineer in Boston. The work I trust is a problem with more
-            than one part, and the job is to make those parts hold together. Sometimes
-            that is an application and its API. Sometimes it is a company that has to
-            source, pack, and sell before the brand means anything.
+            I have a B.S. in Computer Science and Business Administration from
+            Messiah University. At Blue Cross Blue Shield of Massachusetts I worked
+            on React, Angular, Java, and cloud systems in a regulated environment.
           </p>
           <p>
-            From April 2020 to December 2025 I was a software engineer at Blue Cross Blue
-            Shield of Massachusetts. I contributed to an enterprise move from a legacy
-            Angular application to React, worked on cloud designs for older systems with
-            Spring Boot and TAS, and built with React, Angular, Node.js, and Java. I
-            mentored interns and contributed to API monitoring. Before that I kept web
-            platforms at Messiah College and worked as a data analytics intern at HOPE
-            International.
+            I am studying applied machine learning so the systems I build can do more
+            than move data around.
           </p>
-          <p>
-            I have a B.S. in Computer Science and Business Administration from Messiah
-            University, 2018, and a Scrum Master certification. I started Zoma Coffee
-            Roaster, an Ethiopian specialty coffee business, and handed it to my parents.
-            They operate it. There is no café, and I am not the operator.
-          </p>
-          <p>
-            Applied AI is the direction, and it is labeled at the depth the code supports.
-            CareerOS has a real foundation and empty product screens. AgentForge is an
-            OpenEMR audit, before any clinical agent. <Link to="/work">The studies are the record.</Link>
-          </p>
-          <p>
-            <a href="/MAHELET KASSA.pdf" target="_blank" rel="noopener noreferrer">
-              Resume PDF
+          <dl className="facts">
+            <div>
+              <dt>Location</dt>
+              <dd>Boston, MA</dd>
+            </div>
+            <div>
+              <dt>Recent role</dt>
+              <dd>Software Engineer, BCBS Massachusetts</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd>B.S. Computer Science & Business</dd>
+            </div>
+            <div>
+              <dt>Also</dt>
+              <dd>Zoma Coffee, now run by my parents</dd>
+            </div>
+          </dl>
+          <div className="actions">
+            <a className="button" href="/MAHELET KASSA.pdf" target="_blank" rel="noopener noreferrer">
+              Resume
             </a>
-          </p>
+            <Link className="button quiet" to="/contact">
+              Contact
+            </Link>
+          </div>
         </div>
       </div>
+
+      <section className="tool-board">
+        <h2>Tools</h2>
+        {toolGroups.map((group) => (
+          <div key={group.label} className="tool-row">
+            <span>{group.label}</span>
+            <ul>
+              {group.tools.map(([icon, name]) => (
+                <li key={name}>
+                  <i className={icon} aria-hidden="true"></i>
+                  {name}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
     </article>
   )
 }
