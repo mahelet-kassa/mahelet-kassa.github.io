@@ -41,6 +41,8 @@ The repository and the live site disagreed.
 
 **Publish one resume file.** The page links `public/MAHELET KASSA.pdf`. A second, unlinked resume and the duplicate resume and favicon at the repository root are removed, so the deploy matches those links. The portrait file is 165 by 181 pixels. There is no larger source in the repository, so that photo stays as it is.
 
+**Turn the single page into a record of the work.** The site now has routes for selected studies, writing, about, and contact. CareerOS is described from its repository: a Spring Boot and Next.js foundation, Auth.js wired, product screens still empty. AgentForge is described from its status file: Phase 1, before an OpenEMR audit and before an agent. Zoma is the business that was handed to her parents, plus a separate flavor-wheel app. Tillred is a practice with no cited clients. Hebesha is a writing page, and the sample posts in the Habesha app are fixtures. Vercel rewrites deep links to `index.html`. The CloudFront preview, when applied, does the same for 403 and 404.
+
 **Do not merge on every slice.** The branch `portfolio-production-pipeline` collects the work. CI runs on every push to that branch. Production changes when the branch is merged at the end.
 
 ## What is intentionally absent
