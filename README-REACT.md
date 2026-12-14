@@ -111,7 +111,6 @@ mahelet-kassa.github.io/
 ├── css/                   # Original CSS files (preserved)
 │   ├── base.css
 │   ├── main.css
-│   ├── vendor.css
 │   └── fonts.css
 ├── vite.config.js         # Vite configuration
 ├── package.json

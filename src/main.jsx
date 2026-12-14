@@ -6,7 +6,6 @@ import './index.css'
 // Import CSS files
 import '../css/base.css'
 import '../css/main.css'
-import '../css/vendor.css'
 import '../css/fonts.css'
 import './styles/fontawesome.css'
 import './styles/devicon.css'

@@ -42,7 +42,7 @@
 - Scroll to top → React state
 
 ✅ **Assets Preserved:**
-- All CSS files (base.css, main.css, vendor.css, fonts.css)
+- The styles the React page still uses (`base.css`, `main.css`, `fonts.css`)
 - All images copied to public/images/
 - Resume PDF copied to public/
 - Favicon copied to public/
