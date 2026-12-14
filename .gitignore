@@ -30,3 +30,13 @@ yarn-error.log*
 
 # OS
 Thumbs.db
+
+# Terraform local state and provider binaries
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf
+override.tf.json

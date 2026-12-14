@@ -14,7 +14,7 @@ const Preloader = () => {
   if (!isLoading) return null
 
   return (
-    <div id="preloader" style={{ display: isLoading ? 'block' : 'none' }}>
+    <div id="preloader">
       <div id="loader"></div>
     </div>
   )

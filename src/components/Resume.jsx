@@ -79,7 +79,7 @@ const Resume = () => {
               ))}
             </div>
 
-            <h3 className="column-title" style={{ marginTop: '4rem' }}>
+            <h3 className="column-title column-title-follow">
               <i className="fa-solid fa-certificate"></i> Certifications
             </h3>
             <div className="timeline">

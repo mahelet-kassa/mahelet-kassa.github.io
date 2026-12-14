@@ -19,19 +19,7 @@ const PortfolioModal = ({ item, isOpen, onClose }) => {
   return (
     <div
       id={item.id}
-      className={`popup-modal slider mfp-fade ${isOpen ? 'mfp-ready' : 'mfp-hide'}`}
-      style={{
-        position: 'fixed',
-        top: 0,
-        left: 0,
-        right: 0,
-        bottom: 0,
-        zIndex: 10000,
-        display: isOpen ? 'flex' : 'none',
-        alignItems: 'center',
-        justifyContent: 'center',
-        backgroundColor: 'rgba(0, 0, 0, 0.8)',
-      }}
+      className="portfolio-modal-overlay"
       onClick={(e) => {
         if (e.target === e.currentTarget) {
           onClose()
@@ -39,16 +27,7 @@ const PortfolioModal = ({ item, isOpen, onClose }) => {
       }}
     >
       <div
-        className="popup-modal-content"
-        style={{
-          backgroundColor: '#fff',
-          padding: '40px',
-          maxWidth: '600px',
-          width: '90%',
-          maxHeight: '90vh',
-          overflowY: 'auto',
-          position: 'relative',
-        }}
+        className="popup-modal portfolio-modal-panel"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="description-box">

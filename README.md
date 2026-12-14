@@ -1,111 +1,57 @@
-# Mahelet Kassa - Personal Portfolio Website
+# Mahelet Kassa — Personal Portfolio
 
-A modern, responsive personal portfolio website showcasing my work as a Full Stack Software Engineer based in Boston, MA.
+A static personal site built with React 18 and Vite. The browser downloads HTML, CSS, JavaScript, and images. There is no application server, database, or contact API. The contact links open the visitor's email client.
 
-## 🌐 Live Site
+## Production
 
-Visit the live website at: [maheletkassa.com](https://maheletkassa.com/) or [mahelet-kassa.github.io](https://mahelet-kassa.github.io/)
+The live site is [https://mahelet-kassa-github-io.vercel.app/](https://mahelet-kassa-github-io.vercel.app/).
 
-## 📋 About
+Vercel builds this repository and serves the Vite output. Response headers for that host are in `vercel.json`, so the header policy is reviewed with the code. GitHub Actions (`.github/workflows/ci.yml`) runs `npm run lint` and `npm run build` on pull requests and on pushes to `master`. CI uses `package-lock.json`.
 
-This is my personal portfolio website featuring:
-- **About Section**: Introduction and professional background
-- **Technical Skills**: Showcase of technologies and frameworks I work with
-- **Portfolio**: Collection of my projects including:
-  - E-Commerce Platform (MERN stack)
-  - Restaurant Reservation Platform
-  - Recipe Finder (React Native)
-  - BEEHIVE (Event management application)
-- **Resume**: Work experience, education, and certifications
-- **Contact**: Ways to get in touch
+GitHub Pages on this repository publishes the branch root. That copy loads `/src/main.jsx`, which browsers do not compile, so it is not a second production site. Disable it in the repository under **Settings → Pages**.
 
-## 🛠️ Technologies Used
+`maheletkassa.com` has no DNS records. Use it as a canonical URL only after a hosted zone exists.
 
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Libraries & Frameworks**:
-  - jQuery
-  - Font Awesome (Icons)
-  - Material Icons
-  - Devicons (Technology icons)
-  - Owl Carousel (Skills slider)
-- **Fonts**: Poppins, Lora
-- **Build Tools**: Grunt, ESLint
-- **Backend**: PHP (for contact form email handling)
+A change reaches the current host when it is pushed to the branch Vercel is watching. The Actions log is the record that the same commit linted and built.
 
-## 🚀 Getting Started
+`infra/` describes a private S3 bucket and a CloudFront preview. That preview is not the public URL. Apply it only after an AWS account is configured, and keep sending people to the Vercel hostname until the two copies match.
 
-### Prerequisites
+## Local development
 
-- Node.js and npm (or yarn)
-- A local web server (or use the provided npm script)
+Requirements: Node.js 20 and npm.
 
-### Installation
-
-1. Clone the repository:
 ```bash
 git clone https://github.com/mahelet-kassa/mahelet-kassa.github.io.git
 cd mahelet-kassa.github.io
+npm ci
+npm run dev
 ```
 
-2. Install dependencies:
+The dev server prints a local URL, usually `http://localhost:5173`.
+
 ```bash
-npm install
-# or
-yarn install
+npm run lint
+npm run build
+npm run preview
 ```
 
-3. Start a local development server:
-```bash
-npm run serve
-```
+`npm run build` writes the deployable site to `dist/`.
 
-The site will be available at `http://localhost:8090`
-
-## 📁 Project Structure
+## Project layout
 
 ```
-mahelet-kassa.github.io/
-├── css/                 # Stylesheets
-│   ├── base.css         # Base styles
-│   ├── main.css         # Main styles
-│   ├── vendor.css       # Third-party styles
-│   └── fonts.css        # Font definitions
-├── js/                  # JavaScript files
-│   ├── main.js          # Main JavaScript logic
-│   ├── plugins.js       # jQuery plugins
-│   └── jquery-2.1.3.min.js
-├── images/              # Images and assets
-│   ├── portfolio/       # Portfolio project images
-│   └── ...
-├── fonts/               # Custom fonts (Poppins, Lora)
-├── inc/                 # Includes (PHP for email)
-├── index.html           # Main HTML file
-├── package.json         # Node.js dependencies
-└── README.md           # This file
+src/                  React components, styles, and portfolio data
+public/               Images, favicon, and resume PDFs copied as-is
+css/                  Original stylesheets imported by the app
+vercel.json           Production response headers
+.github/workflows/    Lint and build
 ```
 
-## 🎨 Features
-
-- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
-- **Smooth Scrolling**: Navigation with smooth scroll animations
-- **Interactive Portfolio**: Modal popups showcasing project details
-- **Skills Carousel**: Animated carousel displaying technical skills
-- **Contact Form**: Email functionality via PHP backend
-- **Resume Download**: PDF resume download option
-
-## 📝 License
-
-- **Software Code**: Licensed under [GNU GPLv3](LICENSE)
-- **Content**: Licensed under [CC-BY-NC-SA 4.0](LICENSE)
-
-## 👤 Author
+## Author
 
 **Mahelet Kassa**
-- Website: [maheletkassa.com](https://maheletkassa.com/)
-- GitHub: [@mk1366](https://github.com/mk1366)
+
+- Site: [mahelet-kassa-github-io.vercel.app](https://mahelet-kassa-github-io.vercel.app/)
+- GitHub: [@mahelet-kassa](https://github.com/mahelet-kassa)
 - LinkedIn: [mahelet-kassa](https://www.linkedin.com/in/mahelet-kassa/)
 - Email: maheletkassa1@gmail.com
-
-
-
-

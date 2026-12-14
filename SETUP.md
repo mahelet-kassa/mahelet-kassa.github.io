@@ -81,10 +81,7 @@ public/
 
 ## Deployment
 
-For GitHub Pages, you can:
-1. Build the project: `npm run build`
-2. Copy the `dist` folder contents to your GitHub Pages branch
-3. Or use `gh-pages` package for automatic deployment
+Production is https://mahelet-kassa-github-io.vercel.app/. See the README. GitHub Pages on this repository serves the source tree and is not the production site. `npm run build` writes the deployable files to `dist/`.
 
 ## Troubleshooting
 

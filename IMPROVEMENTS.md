@@ -163,8 +163,8 @@
   ```html
   <meta property="og:title" content="Mahelet Kassa - Full Stack Software Engineer">
   <meta property="og:description" content="...">
-  <meta property="og:image" content="https://maheletkassa.com/images/Mahi-profile.jpg">
-  <meta property="og:url" content="https://maheletkassa.com">
+  <meta property="og:image" content="https://mahelet-kassa-github-io.vercel.app/images/Mahi-profile.jpg">
+  <meta property="og:url" content="https://mahelet-kassa-github-io.vercel.app">
   ```
 
 ### 22. **Structured Data**
@@ -177,7 +177,7 @@
     "@type": "Person",
     "name": "Mahelet Kassa",
     "jobTitle": "Full Stack Software Engineer",
-    "url": "https://maheletkassa.com"
+    "url": "https://mahelet-kassa-github-io.vercel.app"
   }
   </script>
   ```
@@ -186,7 +186,7 @@
 - **Issue**: Missing canonical URL
 - **Fix**: Add canonical link
   ```html
-  <link rel="canonical" href="https://maheletkassa.com/">
+  <link rel="canonical" href="https://mahelet-kassa-github-io.vercel.app/">
   ```
 
 ## 📱 Mobile & Responsive

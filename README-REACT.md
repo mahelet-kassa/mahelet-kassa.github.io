@@ -15,7 +15,7 @@ This is a complete React conversion of the original portfolio website, featuring
 
 ## 🌐 Live Site
 
-Visit the live website at: [maheletkassa.com](https://maheletkassa.com/)
+Production is [https://mahelet-kassa-github-io.vercel.app/](https://mahelet-kassa-github-io.vercel.app/). See the README for why that is the only public URL.
 
 ## 📋 Features
 
@@ -139,39 +139,9 @@ mahelet-kassa.github.io/
 
 ## 🚢 Deployment
 
-### GitHub Pages
+`npm run build` writes the static site to `dist/`. Production is Vercel, and response headers live in `vercel.json`. GitHub Actions lints and builds on pull requests and on `master`.
 
-1. Build the project:
-```bash
-npm run build
-```
-
-2. Deploy the `dist` folder to GitHub Pages
-
-Or use the `gh-pages` package:
-```bash
-npm install --save-dev gh-pages
-```
-
-Add to `package.json`:
-```json
-"scripts": {
-  "deploy": "npm run build && gh-pages -d dist"
-}
-```
-
-Then run:
-```bash
-npm run deploy
-```
-
-### Other Platforms
-
-The built `dist` folder can be deployed to:
-- Vercel
-- Netlify
-- AWS S3
-- Any static hosting service
+GitHub Pages for this repository publishes the branch root, which still points at `/src/main.jsx`. Browsers do not compile that file, so Pages is not a production host. Disable it under Settings → Pages.
 
 ## 🛠️ Development
 
@@ -194,7 +164,7 @@ The original CSS files in the `css/` directory are preserved. You can:
 
 ## 📝 Notes
 
-- The contact form functionality (PHP) is not included in the React version. Consider using a service like Formspree or EmailJS for form handling.
+- Contact is a `mailto` link. There is no server-side form.
 - All images should be placed in the `public/images/` directory
 - The resume PDF should be in the `public/` directory
 

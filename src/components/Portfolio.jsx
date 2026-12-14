@@ -7,12 +7,12 @@ const Portfolio = () => {
 
   const openModal = (modalId) => {
     setActiveModal(modalId)
-    document.body.style.overflow = 'hidden'
+    document.body.classList.add('modal-open')
   }
 
   const closeModal = () => {
     setActiveModal(null)
-    document.body.style.overflow = 'auto'
+    document.body.classList.remove('modal-open')
   }
 
   return (

@@ -23,7 +23,7 @@ const BackToTop = () => {
   }
 
   return (
-    <div id="go-top" style={{ display: isVisible ? 'block' : 'none' }}>
+    <div id="go-top" className={isVisible ? 'is-visible' : undefined}>
       <a className="smoothscroll" title="Back to Top" href="#top" onClick={handleClick}>
         <i className="fa-solid fa-arrow-up"></i>
       </a>
